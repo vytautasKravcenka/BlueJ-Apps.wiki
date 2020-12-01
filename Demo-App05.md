@@ -82,7 +82,11 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 
 ## Evaluation (10  Marks)
 
-*The student must write a simple evaluation which includes 5 suggested improvements*
+* No saving of information
+* Input from screen only (no reading from files)
+* No feedback on cost (delivery, restocking etc.)
+* Writing command words might get tiring (could be better with click to choose)
+* Not an actual application just a console of BlueJ
 
 
 
