@@ -57,23 +57,23 @@ Please watch this video [How to Create Class and Use Case Diagrams using Visual 
 *The student must complete the following black box tests.  The actual product and id can be changed*
 | Test No | Proposed Test | Data Entered | Expected Result | Actual Result | Comments |
 |:---:|-----|------|------|------|------|
-| 01 | Add Product | id = 111,<br/> Name = "Samsung Galaxy S10" | Product added | New Product added 111: Samsung Galaxy S10 quantity: 0 | |
-| 02 | Add Product | id = 112,<br/> Name = "Samsung Galaxy S20" | Product added | New Product added 112: Samsung Galaxy S20 quantity: 0 | |
-| 03 | Add Product | id = 113,<br/> Name = "Apple iPhone 11" | Product added | New Product added 113: Apple iPhone 11 quantity: 0 | |
-| 04 | Add Product | id = 114,<br/> Name = "Apple iPhone 12" | Product added | New Product added 114: Apple iPhone 12 quantity: 0 | |
-| 05 | Add Product | id = 115,<br/> Name = "Motorola G9 Plus" | Product added | New Product added 115: Motorola G9 Plus quantity: 0 | |
-| 06 | Add Product<br/>(duplicate ID) | id = 113,<br/> name = "Google Pixel 5" | Error Message | Duplicate id or blank name, item not added! | |
-| 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message | Duplicate id or blank name, item not added! | |
-| 08 | Remove Product | id = 113| Product removed | Apple iPhone 11 removed | |
-| 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message | No product with that ID! | |
-| 10 | Print All Products | Print Chosen | 4 products listed | Printing Jeff's Stock List ================= 111: Samsung Galaxy S10 quantity: 0 112: Samsung Galaxy S20 quantity: 0 114: Apple iPhone 12 quantity: 0 115: Motorola G9 Plus quantity: 0 | |
-| 11 | Deliver Product | id = 112,<br/> amount = 8 | quantity = 8 | Delivered 8 of Samsung Galaxy S20. Final quantity in stock: 8 | |
-| 12 | Deliver Product<br/>(-ve amount) | id = 112,<br/>amount = -4 | Error Message | Attempt to restock Samsung Galaxy S20 with a non-positive amount: -4 | |
-| 13 | Sell Product | id = 112,<br/> amount = 2 | quantity = 6 | Sold 2 of Samsung Galaxy S20. Final quantity in stock: 6 | |   
+| 01 | Add Product | id = 111,<br/> Name = "Samsung Galaxy S10" | Product added | New Product added 111: Samsung Galaxy S10 quantity: 0 | works |
+| 02 | Add Product | id = 112,<br/> Name = "Samsung Galaxy S20" | Product added | New Product added 112: Samsung Galaxy S20 quantity: 0 | works |
+| 03 | Add Product | id = 113,<br/> Name = "Apple iPhone 11" | Product added | New Product added 113: Apple iPhone 11 quantity: 0 | works |
+| 04 | Add Product | id = 114,<br/> Name = "Apple iPhone 12" | Product added | New Product added 114: Apple iPhone 12 quantity: 0 | works |
+| 05 | Add Product | id = 115,<br/> Name = "Motorola G9 Plus" | Product added | New Product added 115: Motorola G9 Plus quantity: 0 | works |
+| 06 | Add Product<br/>(duplicate ID) | id = 113,<br/> name = "Google Pixel 5" | Error Message | Duplicate id or blank name, item not added! | works |
+| 07 | Add Product<br/>(blank name) | id = 116,<br/> name = "" | Error Message | Duplicate id or blank name, item not added! | works |
+| 08 | Remove Product | id = 113| Product removed | Apple iPhone 11 removed | works |
+| 09 | Remove Product<br/>(invalid ID) | id = 203| Error Message | No product with that ID! | works |
+| 10 | Print All Products | Print Chosen | 4 products listed | Printing Jeff's Stock List ================= 111: Samsung Galaxy S10 quantity: 0 112: Samsung Galaxy S20 quantity: 0 114: Apple iPhone 12 quantity: 0 115: Motorola G9 Plus quantity: 0 | works |
+| 11 | Deliver Product | id = 112,<br/> amount = 8 | quantity = 8 | Delivered 8 of Samsung Galaxy S20. Final quantity in stock: 8 | works |
+| 12 | Deliver Product<br/>(-ve amount) | id = 112,<br/>amount = -4 | Error Message | Attempt to restock Samsung Galaxy S20 with a non-positive amount: -4 | works |
+| 13 | Sell Product | id = 112,<br/> amount = 2 | quantity = 6 | Sold 2 of Samsung Galaxy S20. Final quantity in stock: 6 | works |   
 | 14 | Sell Product<br/>(> stock) | id = 112,<br/> amount = 10 | quantity = 0 | Failed to sell 10 of Samsung Galaxy S20 Selling 6 of Samsung Galaxy S20 Lacking 4 copies of Samsung Galaxy S20 | No final quantity return |   
-| 15 | Sell Product<br/>(-ve quantity) | id = 112,<br/> quantity = -2 | Error Message | Failed to sell -2 of Samsung Galaxy S20 Negative amount or 0! | |   
-| 16 | Search Product | name = "Samsung" | 1 Product Listed | Printing searched products: Search word: Samsung 111: Samsung Galaxy S10 quantity: 0 112: Samsung Galaxy S20 quantity: 0 | |
-| 17 | Low Stock | amount = 2 | 3 Products Listed | Printing low stock products: 111: Samsung Galaxy S10 quantity: 0 112: Samsung Galaxy S20 quantity: 0 114: Apple iPhone 12 quantity: 0 115: Motorola G9 Plus quantity: 0 | |
+| 15 | Sell Product<br/>(-ve quantity) | id = 112,<br/> quantity = -2 | Error Message | Failed to sell -2 of Samsung Galaxy S20 Negative amount or 0! | works |   
+| 16 | Search Product | name = "Samsung" | 1 Product Listed | Printing searched products: Search word: Samsung 111: Samsung Galaxy S10 quantity: 0 112: Samsung Galaxy S20 quantity: 0 | works (predicted result wrong)|
+| 17 | Low Stock | amount = 2 | 3 Products Listed | Printing low stock products: 111: Samsung Galaxy S10 quantity: 0 112: Samsung Galaxy S20 quantity: 0 114: Apple iPhone 12 quantity: 0 115: Motorola G9 Plus quantity: 0 | works (predicted result wrong)|
 
 *The student must provide a link to a text file recording (or recordings) of this testing from a terminal window*   
 
